@@ -1,0 +1,203 @@
+{
+  "nodes": [
+    {
+      "id": "gate",
+      "x": 40,
+      "y": 220,
+      "label": "Main gate"
+    },
+    {
+      "id": "garden",
+      "x": 160,
+      "y": 220,
+      "label": "Garden"
+    },
+    {
+      "id": "steps",
+      "x": 280,
+      "y": 140,
+      "label": "Steps"
+    },
+    {
+      "id": "library",
+      "x": 450,
+      "y": 100,
+      "label": "Library"
+    },
+    {
+      "id": "ramp",
+      "x": 280,
+      "y": 300,
+      "label": "Ramp"
+    },
+    {
+      "id": "hall",
+      "x": 450,
+      "y": 300,
+      "label": "Lecture hall"
+    },
+    {
+      "id": "cafe",
+      "x": 600,
+      "y": 220,
+      "label": "Caf\u00e9"
+    },
+    {
+      "id": "clinic",
+      "x": 600,
+      "y": 80,
+      "label": "Clinic"
+    },
+    {
+      "id": "annex",
+      "x": 160,
+      "y": 65,
+      "label": "Annex"
+    }
+  ],
+  "edges": [
+    {
+      "id": "a",
+      "source": "gate",
+      "target": "garden",
+      "distance_m": 120,
+      "stairs": false,
+      "slope_pct": 1,
+      "width_m": 2,
+      "surface": "smooth",
+      "bidirectional": true
+    },
+    {
+      "id": "b",
+      "source": "garden",
+      "target": "steps",
+      "distance_m": 145,
+      "stairs": false,
+      "slope_pct": 4,
+      "width_m": 1.6,
+      "surface": "smooth",
+      "bidirectional": true
+    },
+    {
+      "id": "c",
+      "source": "steps",
+      "target": "library",
+      "distance_m": 175,
+      "stairs": true,
+      "slope_pct": 0,
+      "width_m": 1.3,
+      "surface": "smooth",
+      "bidirectional": true
+    },
+    {
+      "id": "d",
+      "source": "garden",
+      "target": "ramp",
+      "distance_m": 160,
+      "stairs": false,
+      "slope_pct": 3,
+      "width_m": 1.8,
+      "surface": "smooth",
+      "bidirectional": true
+    },
+    {
+      "id": "e",
+      "source": "ramp",
+      "target": "hall",
+      "distance_m": 180,
+      "stairs": false,
+      "slope_pct": 5,
+      "width_m": 1.5,
+      "surface": "smooth",
+      "bidirectional": true
+    },
+    {
+      "id": "f",
+      "source": "hall",
+      "target": "library",
+      "distance_m": 210,
+      "stairs": false,
+      "slope_pct": 2,
+      "width_m": 1.8,
+      "surface": "smooth",
+      "bidirectional": true
+    },
+    {
+      "id": "g",
+      "source": "hall",
+      "target": "cafe",
+      "distance_m": 175,
+      "stairs": false,
+      "slope_pct": 2,
+      "width_m": 1.4,
+      "surface": "smooth",
+      "bidirectional": true
+    },
+    {
+      "id": "h",
+      "source": "cafe",
+      "target": "clinic",
+      "distance_m": 150,
+      "stairs": false,
+      "slope_pct": 1,
+      "width_m": 1.5,
+      "surface": "smooth",
+      "bidirectional": true
+    },
+    {
+      "id": "i",
+      "source": "clinic",
+      "target": "library",
+      "distance_m": 160,
+      "stairs": false,
+      "slope_pct": 2,
+      "width_m": 1.4,
+      "surface": "smooth",
+      "bidirectional": true
+    },
+    {
+      "id": "j",
+      "source": "garden",
+      "target": "annex",
+      "distance_m": 160,
+      "stairs": false,
+      "slope_pct": 2,
+      "width_m": 0.65,
+      "surface": "smooth",
+      "bidirectional": true
+    },
+    {
+      "id": "k",
+      "source": "annex",
+      "target": "library",
+      "distance_m": 300,
+      "stairs": false,
+      "slope_pct": 3,
+      "width_m": null,
+      "surface": "unknown",
+      "bidirectional": true
+    },
+    {
+      "id": "l",
+      "source": "steps",
+      "target": "ramp",
+      "distance_m": 165,
+      "stairs": false,
+      "slope_pct": 12,
+      "width_m": 1.2,
+      "surface": "rough",
+      "bidirectional": true
+    },
+    {
+      "id": "m",
+      "source": "steps",
+      "target": "hall",
+      "distance_m": 250,
+      "stairs": false,
+      "slope_pct": 4,
+      "width_m": 1.5,
+      "surface": "gravel",
+      "bidirectional": true
+    }
+  ]
+}

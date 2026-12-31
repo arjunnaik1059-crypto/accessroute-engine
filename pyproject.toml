@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "accessroute-local"
+version = "0.1.0"
+description = "Offline accessibility-aware graph routing and inspection workbench"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+dependencies = []
+[project.scripts]
+accessroute = "accessroute.__main__:main"
+[tool.setuptools.packages.find]
+include = ["accessroute*"]
+[tool.setuptools.package-data]
+accessroute = ["web/*.html", "web/*.js", "web/*.css"]

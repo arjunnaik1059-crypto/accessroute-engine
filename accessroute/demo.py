@@ -1,0 +1,6 @@
+"""Fictional campus graph: coordinates and accessibility are illustrative only."""
+
+def demo_graph():
+    nodes = [('gate',40,220,'Main gate'),('garden',160,220,'Garden'),('steps',280,140,'Steps'),('library',450,100,'Library'),('ramp',280,300,'Ramp'),('hall',450,300,'Lecture hall'),('cafe',600,220,'Café'),('clinic',600,80,'Clinic'),('annex',160,65,'Annex')]
+    links = [('a','gate','garden',120,False,1,2,'smooth'),('b','garden','steps',145,False,4,1.6,'smooth'),('c','steps','library',175,True,0,1.3,'smooth'),('d','garden','ramp',160,False,3,1.8,'smooth'),('e','ramp','hall',180,False,5,1.5,'smooth'),('f','hall','library',210,False,2,1.8,'smooth'),('g','hall','cafe',175,False,2,1.4,'smooth'),('h','cafe','clinic',150,False,1,1.5,'smooth'),('i','clinic','library',160,False,2,1.4,'smooth'),('j','garden','annex',160,False,2,0.65,'smooth'),('k','annex','library',300,False,3,None,'unknown'),('l','steps','ramp',165,False,12,1.2,'rough'),('m','steps','hall',250,False,4,1.5,'gravel')]
+    return {'nodes':[dict(id=i,x=x,y=y,label=l) for i,x,y,l in nodes], 'edges':[dict(id=i,source=s,target=t,distance_m=d,stairs=st,slope_pct=sl,width_m=w,surface=su,bidirectional=True) for i,s,t,d,st,sl,w,su in links]}
